@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.csv
+*.tif
+*.tiff
+*.zip
+*.rar
+*.h5
+*.pkl
+*.pt
+*.pth
